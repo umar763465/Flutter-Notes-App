@@ -89,7 +89,7 @@ lib/
 Clone the repository:
 
 ```bash
-git clone https://github.com/umar763465/flutter-notes-app-sqflite.git
+git clone https://github.com/umarjawad123/flutter-notes-app-sqflite.git
 
 Navigate to project folder:
 cd flutter-notes-app-sqflite
